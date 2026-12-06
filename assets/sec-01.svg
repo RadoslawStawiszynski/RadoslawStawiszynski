@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="84" viewBox="0 0 1200 84" role="img" aria-label="REALIZACJE">
+  <rect width="1200" height="84" fill="#0d1117"/>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace">
+    <rect x="0" y="16" width="96" height="52" fill="#3fb950"/>
+    <text x="48" y="51" fill="#0d1117" font-size="26" font-weight="800" text-anchor="middle">01</text>
+    <text x="120" y="53" fill="#e6edf3" font-size="30" font-weight="800" letter-spacing="4">REALIZACJE</text>
+    <rect x="120" y="66" width="1080" height="4" fill="#30363d"/>
+    <rect x="120" y="66" width="240" height="4" fill="#3fb950"/>
+  </g>
+</svg>

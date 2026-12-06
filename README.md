@@ -1,16 +1,14 @@
-# Radosław Stawiszyński · AI Engineer
-
-**Od pomysłu do wdrożenia. Aplikacje, strony, systemy i infrastruktura, budowane z AI.**
+<img src="assets/header.svg" width="100%" alt="Radosław Stawiszyński · AI Engineer. Od pomysłu do wdrożenia.">
 
 Projektuję i dowożę oprogramowanie, w którym kod pisze zespół agentów AI, a ja odpowiadam za całą resztę:
 zrozumienie problemu, architekturę, specyfikację, przegląd, testy i wdrożenie.
 Za mną dziesięć lat prowadzenia projektów technicznych i zespołów. Kończę inżynierskie studia informatyczne.
 
-> *Kod jest dziś tani. Drogie jest to, żeby działał.*
+<img src="assets/motto.svg" width="100%" alt="Kod jest dziś tani. Drogie jest to, żeby działał.">
 
 *AI Engineer from Poland. I design software with a team of AI agents and own everything around the code: architecture, specs, review, tests and delivery.*
 
-## Realizacje
+<img src="assets/sec-01.svg" width="100%" alt="01 Realizacje">
 
 | Projekt | Co to jest | Stos |
 |---|---|---|
@@ -28,7 +26,7 @@ Za mną dziesięć lat prowadzenia projektów technicznych i zespołów. Kończ�
 | [Salon Gier](https://github.com/RadoslawStawiszynski/salon-gier) | Pięć gier przeglądarkowych | TypeScript, Canvas |
 | [Parafia Zielona Dolina](https://github.com/RadoslawStawiszynski/parafia-zielona-dolina) | Serwis parafii z panelem treści | Astro |
 
-## Co mogę zbudować
+<img src="assets/sec-02.svg" width="100%" alt="02 Co mogę zbudować">
 
 - **Aplikacje na miarę:** webowe, na telefon, na komputer. *Rust · TypeScript · PostgreSQL*
 - **Strony, które sam edytujesz:** szybkie, widoczne w Google. *Astro · Next.js · CMS*
@@ -36,4 +34,8 @@ Za mną dziesięć lat prowadzenia projektów technicznych i zespołów. Kończ�
 - **AI w firmie:** lokalne modele, asystenci, automatyzacja. *Claude · Ollama · Python*
 - **Dane i raporty:** z systemów firmowych do czytelnych wskaźników. *SQL · ETL*
 
-Portfolio: [radek.korp-cbm.com](https://radek.korp-cbm.com/)
+<img src="assets/sec-03.svg" width="100%" alt="03 Kontakt">
+
+Masz pomysł? Opowiedz mi o nim: **[radek.korp-cbm.com](https://radek.korp-cbm.com/)**
+
+<img src="assets/footer.svg" width="100%" alt="A.M.D.G.">
